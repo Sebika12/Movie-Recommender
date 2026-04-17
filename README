@@ -1,0 +1,91 @@
+# 🎬 Movie Recommendation System (Flask + AI)
+
+A movie recommendation web application built using Python, Flask, and Machine Learning. It suggests similar movies based on user input using Cosine Similarity and displays results in a Netflix-style UI with movie posters from TMDB API.
+
+---
+
+## 🚀 Features
+
+- 🎯 AI-based movie recommendation system
+- 🧠 Content-based filtering (Cosine Similarity)
+- 🌐 Flask web application
+- 🎨 Netflix-style dark UI
+- 🖼️ Movie posters using TMDB API
+- 🔍 Partial search support
+- 💡 Simple and interactive UI
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Flask
+- Pandas
+- Scikit-learn
+- HTML
+- CSS
+- TMDB API
+
+---
+
+## 📂 Project Structure
+
+Movie_Recommendation_App/
+│
+├── app.py
+├── recommend.py
+├── tmdb_5000_movies.csv
+│
+├── templates/
+│   └── index.html
+│
+└── static/
+    └── style.css
+
+---
+
+## ⚙️ How It Works
+
+1. Load dataset (movies, overview, genres)
+2. Clean and preprocess text data
+3. Convert text into vectors using CountVectorizer
+4. Compute similarity using Cosine Similarity
+5. Find top 5 similar movies
+6. Fetch posters using TMDB API
+7. Display results in web UI
+
+---
+
+## ▶️ How to Run
+
+### 1. Clone repository
+```bash
+git clone https://github.com/your-username/Movie-Recommendation.git
+cd Movie-Recommendation
+pip install flask pandas scikit-learn requests
+python app.py 
+```
+### 2. Run in browser
+http://127.0.0.1:5000/
+🔑 TMDB API Setup
+
+To show movie posters:
+
+Create account: https://www.themoviedb.org/
+Get API Key
+Add it in recommend.py:
+API_KEY = "YOUR_TMDB_API_KEY"
+
+📸 UI Preview
+
+Netflix-style dark interface with movie cards and posters.
+📈 Future Improvements
+🔥 Upgrade to TF-IDF model
+🤖 Improve recommendation accuracy
+☁️ Deploy to Azure / Render
+❤️ Add favorites system
+🔍 Add autocomplete search
+👩‍💻 Author
+
+Sebika Upadhyaya Poudel
+IT Student | Aspiring Data & AI Developer
