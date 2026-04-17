@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Recommender</title>
+
+    <!-- Link CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="navbar">
+        NETFLIX STYLE MOVIE RECOMMENDER
+    </div>
+
+    <div class="container">
+
+        <form method="POST">
+            <input type="text" name="movie" placeholder="Search a movie..." required>
+            <button type="submit">Recommend</button>
+        </form>
+
+        {% if movies %}
+            <div class="section-title">Recommended Movies</div>
+
+           <div class="movies">
+    {% for movie in movies %}
+        <div class="card">
+            <img src="{{ movie.poster }}" alt="poster">
+            <div class="title">{{ movie.title }}</div>
+        </div>
+    {% endfor %}
+</div>
+        {% endif %}
+
+    </div>
+
+</body>
+</html>
